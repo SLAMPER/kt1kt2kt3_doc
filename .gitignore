@@ -1,0 +1,16 @@
+# dotnet
+bin/
+obj/
+*.user
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# данные программы (не часть репозитория)
+contacts.json
