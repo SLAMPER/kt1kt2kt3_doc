@@ -1,4 +1,4 @@
-# 📒 Address Book (Адресная книга)
+# Address Book (Адресная книга)
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download)
 [![C#](https://img.shields.io/badge/C%23-14-178600?logo=csharp)](https://learn.microsoft.com/dotnet/csharp/)
